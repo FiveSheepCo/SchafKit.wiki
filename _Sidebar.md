@@ -1,2 +1,2 @@
-[Home](/home)
-[Extensions](/extensions)
+[Home](./)
+[Extensions](./extensions)
