@@ -1,3 +1,2 @@
-[Home](./)
-<hr/>
+[Home](./)<hr/>
 [Extensions](./extensions)
