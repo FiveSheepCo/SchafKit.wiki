@@ -1,5 +1,6 @@
 [Home](./)
 
 **Extensions**    
+| [Character](./character-extensions)   
 | [Data](./data-extensions)   
 | [Date](./date-extensions)
