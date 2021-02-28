@@ -10,5 +10,9 @@ var toString: String
 ///   - decimals: The maximum number of decimals to display. Standard rounding is applied. The default is `2`.
 ///   - separatesThousands: Whether thousands should be separated according to the current locale.
 ///   - locale: The locale to be used for formatting.
-func toFormattedString(decimals: Int = 2, separatesThousands: Bool = true, locale: Locale = .autoupdatingCurrent) -> String
+func toFormattedString(
+  decimals: Int = 2,
+  separatesThousands: Bool = true,
+  locale: Locale = .autoupdatingCurrent
+) -> String
 ```
