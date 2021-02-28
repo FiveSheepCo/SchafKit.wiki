@@ -1,5 +1,3 @@
 [Home](./)
-
 <hr/>
-
 [Extensions](./extensions)
