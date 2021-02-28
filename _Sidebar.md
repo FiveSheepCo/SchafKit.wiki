@@ -7,3 +7,4 @@
 | [Double](./double-extensions)   
 | [Hashable](./hashable-extensions)   
 | [NSMutableAttributedString](./nsmutableattributedstring-extensions)   
+| [NSObject](./nsobject-extensions)   
