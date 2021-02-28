@@ -8,3 +8,4 @@
 | [Hashable](./hashable-extensions)   
 | [NSMutableAttributedString](./nsmutableattributedstring-extensions)   
 | [NSObject](./nsobject-extensions)   
+| [String](./string-extensions)   
