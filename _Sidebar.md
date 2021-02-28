@@ -1,4 +1,4 @@
 [Home](./)
 
-[Extensions](./extensions)   
+**Extensions**    
 | [Date](./date-extensions)
