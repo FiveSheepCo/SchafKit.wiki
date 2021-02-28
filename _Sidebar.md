@@ -3,4 +3,5 @@
 **Extensions**    
 | [Character](./character-extensions)   
 | [Data](./data-extensions)   
-| [Date](./date-extensions)
+| [Date](./date-extensions)   
+| [Double](./double-extensions)
